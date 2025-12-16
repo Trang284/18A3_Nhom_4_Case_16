@@ -1,0 +1,61 @@
+student_id,full_name,province,exam_score,grad_year
+SV1000 ,Nguyen van A,Da Nang,18.0,2023 
+SV1001,LE   VAN  C,Đà Nẵng,25.0,2023
+ SV1002,  Tran  thi B,TP HCM,20.5,2023
+ SV1003,Hoang   van e,Hà Nội,"24,5",n/a
+ SV1004,pham  thi d,HA NOI,25.0,2023
+ SV1005,Hoang   van e,nam  dinh,25.0,2023 
+sv1006,  Tran  thi B,Tp.HCM,23.75,2023
+SV1007,  Tran  thi B,Hà Nội,"24,5",n/a
+SV1008,Hoang   van e,Đà Nẵng,25.0,2023 
+ SV1009,Nguyen van A,Đà Nẵng,18d,2023 
+SV1010 ,LE   VAN  C,TP HCM,-1,2023 
+sv1011,pham  thi d,Tp.HCM,23.75,2023
+SV1012,Hoang   van e,Da Nang,23.75,2023 
+SV1013,LE   VAN  C,Nam Định,18.0,n/a
+sv1014,pham  thi d,nam  dinh,18d,2022
+SV1015 ,pham  thi d,Hà Nội,"24,5",2022
+ SV1016,Nguyen van A,TP HCM,18.0,n/a
+sv1017,pham  thi d,Ha Noi,-1,2022
+SV1018,Hoang   van e,HA NOI,23.75,n/a
+SV1019,  Tran  thi B,Da Nang,"24,5",2023
+SV1020,Nguyen van A,Tp.HCM,"24,5",2023
+ SV1021,pham  thi d,Nam Định,"24,5",2023
+SV1022 ,pham  thi d,nam  dinh,20.5,2022
+SV1023,Hoang   van e,HA NOI,18d,2023 
+ SV1024,Hoang   van e,nam  dinh,23.75,2022
+sv1025,Nguyen van A,Nam dinh,-1,n/a
+sv1026,LE   VAN  C,nam  dinh,27.5,n/a
+SV1027,pham  thi d,Nam Định,18d,2023
+sv1028,Hoang   van e,Nam Định,18d,2022
+ SV1029,LE   VAN  C,Đà Nẵng,23.75,2023 
+SV1030 ,LE   VAN  C,Nam Định,20.5,2023 
+ SV1031,LE   VAN  C,Tp.HCM,23.75,2023 
+SV1032 ,pham  thi d,Nam Định, 23.0 ,2022
+sv1033,pham  thi d,Hà Nội,23.75,2022
+SV1034,  Tran  thi B,Nam dinh,18d,n/a
+sv1035,pham  thi d,Tp.HCM,23.75,2022
+sv1036,pham  thi d,Nam Định,18.0,2023 
+SV1037,LE   VAN  C,nam  dinh,-1,2023 
+SV1038,pham  thi d,Da Nang,25.0,n/a
+SV1039,Hoang   van e,TP HCM,18d,2023
+sv1040,Nguyen van A,Đà Nẵng, 23.0 ,2023 
+SV1041,LE   VAN  C,Đà Nẵng,23.75,2023 
+sv1042,LE   VAN  C,Tp.HCM,27.5,2023 
+sv1043,Hoang   van e,Đà Nẵng,18.0,2023 
+ SV1044,  Tran  thi B,Hà Nội,"24,5",2023 
+SV1045 ,Hoang   van e,Đà Nẵng, 23.0 ,2023
+SV1046,  Tran  thi B,Nam Định,23.75,2022
+SV1047 ,pham  thi d,TP HCM,23.75,2023
+sv1048,pham  thi d,Da Nang,18d,2022
+SV1049,Hoang   van e,Hà Nội,18d,2023 
+SV1050,pham  thi d,Tp.HCM,23.75,n/a
+SV1051 ,LE   VAN  C,Đà Nẵng,18.0,2023 
+ SV1052,  Tran  thi B,Nam Định,-1,2022
+SV1053 ,LE   VAN  C,Tp.HCM,20.5,n/a
+SV1054 ,Nguyen van A,nam  dinh,-1,2022
+SV1055,Nguyen van A,Da Nang,25.0,n/a
+sv1056,  Tran  thi B,Hà Nội,27.5,2022
+sv1057,Nguyen van A,Ha Noi,-1,2022
+sv1058,Hoang   van e,Hà Nội, 23.0 ,n/a
+sv1059,LE   VAN  C,TP HCM,25.0,2023

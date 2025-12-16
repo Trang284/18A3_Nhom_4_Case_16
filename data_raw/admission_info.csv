@@ -1,0 +1,56 @@
+student_id,major,entry_score,admission_type
+sv1000 ,Công nghệ thông tin,21.0,Điểm thi
+sv1001,ke  toan,23.0,Hoc ba
+ SV1002,cong nghe thong tin,20d,Diem thi
+ sv1003,Kế toán,20d,xet  thang
+SV1004,Công nghệ thông tin,23.0,Diem thi
+ SV1005,Công nghệ thông tin,19.5,Điểm thi
+sv1006,cntt ,26.0,Học bạ
+sv1007,Khoa học dữ liệu,24.5,xet  thang
+SV1008,Tài chính - Ngân hàng,"24,5",Diem thi
+ sv1009,ke  toan, 22 ,Diem thi
+SV1010,khoa hoc du lieu,19.5,Hoc ba
+sv1011,cntt ,18.0,Xet thang
+sv1012,Tai chinh - Ngan hang,23.0,Hoc ba
+sv1013,khoa hoc du lieu,"24,5",Diem thi
+sv1014,Tài chính - Ngân hàng,19.5,Diem thi
+SV1015 ,Ke toan,23.0,Điểm thi
+ SV1016,cntt ,24.5,Diem thi
+sv1017,ke  toan,19.5,Học bạ
+sv1018,ke  toan,23.0,Xet thang
+SV1019,Khoa học dữ liệu,26.0,Diem thi
+sv1020,cong nghe thong tin,18.0,Học bạ
+ sv1021,tai chinh ngan hang,"24,5",Xet thang
+sv1022 ,Ke toan, 22 ,Xet thang
+SV1023,Khoa học dữ liệu,"24,5",Học bạ
+ SV1024,Kế toán,20d,xet  thang
+sv1025,CNTT,26.0,Xét tuyển thẳng
+sv1026,CNTT,19.5,xet  thang
+sv1027,cong nghe thong tin,19.5,Hoc ba
+sv1028,khoa hoc du lieu,21.0,Học bạ
+ SV1029,Ke toan,20d,Học bạ
+SV1030 ,Tai chinh - Ngan hang,26.0,xet  thang
+ sv1031,cong nghe thong tin,24.5,Hoc ba
+SV1032,KHOA HỌC DỮ LIỆU ,19.5,Điểm thi
+sv1033,cong nghe thong tin,19.5,Học bạ
+sv1034,khoa hoc du lieu,21.0,Hoc ba
+sv1035,Ke toan,18.0,Xet thang
+sv1036,KHOA HỌC DỮ LIỆU ,23.0,Hoc ba
+sv1037,Kế toán,20d,Diem thi
+SV1038,cong nghe thong tin,20d,Diem thi
+sv1039,Ke toan,24.5,Hoc ba
+sv1040,tai chinh ngan hang,20d,Học bạ
+sv1041,tai chinh ngan hang,26.0,Diem thi
+sv1042,Ke toan,18.0,xet  thang
+sv1043,tai chinh ngan hang,"24,5",Điểm thi
+SV1044,Công nghệ thông tin,24.5,Học bạ
+SV1045 ,Tai chinh - Ngan hang,20d,Hoc ba
+SV1046,Kế toán, 22 ,Xet thang
+SV1047,khoa hoc du lieu,20d,Diem thi
+sv1048,Tài chính - Ngân hàng,"24,5",xet  thang
+SV1049,CNTT,20d,Hoc ba
+SV1050,Tai chinh - Ngan hang,18.0,xet  thang
+sv1051 ,cntt ,26.0,Xét tuyển thẳng
+SV1052,Công nghệ thông tin,19.5,Diem thi
+SV1053,cong nghe thong tin,20d,Hoc ba
+SV1054 ,ke  toan,26.0,Học bạ

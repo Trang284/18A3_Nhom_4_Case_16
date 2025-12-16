@@ -1,0 +1,74 @@
+student_id,full_name,province,exam_score,grad_year,exam_score_100,major,entry_score,admission_type,entry_score_100,semester,gpa,credits_registered,gpa_100
+SV1000,Nguyen Van A,Đà Nẵng,18.0,2023.0,72.0,Công nghệ thông tin,21.0,Điểm thi,84.0,,,,
+SV1001,Le Van C,Đà Nẵng,25.0,2023.0,100.0,Kế toán,23.0,Học bạ,92.0,,,,
+SV1002,Tran Thi B,TP HCM,20.5,2023.0,82.0,Công nghệ thông tin,20.0,Điểm thi,80.0,2024-1,2.5,14.0,62.5
+SV1002,Tran Thi B,TP HCM,20.5,2023.0,82.0,Công nghệ thông tin,20.0,Điểm thi,80.0,2024-1,3.2,18.0,80.0
+SV1002,Tran Thi B,TP HCM,20.5,2023.0,82.0,Công nghệ thông tin,20.0,Điểm thi,80.0,2024-1,3.2,14.0,80.0
+SV1003,Hoang Van E,Hà Nội,24.5,,98.0,Kế toán,20.0,Xét tuyển thẳng,80.0,,,,
+SV1004,Pham Thi D,Hà Nội,25.0,2023.0,100.0,Công nghệ thông tin,23.0,Điểm thi,92.0,,,,
+SV1005,Hoang Van E,Nam Định,25.0,2023.0,100.0,Công nghệ thông tin,19.5,Điểm thi,78.0,,,,
+SV1006,Tran Thi B,TP HCM,23.75,2023.0,95.0,Công nghệ thông tin,26.0,Học bạ,104.0,2024-1,3.5,18.0,87.5
+SV1007,Tran Thi B,Hà Nội,24.5,,98.0,Khoa học dữ liệu,24.5,Xét tuyển thẳng,98.0,2024-1,4.0,20.0,100.0
+SV1008,Hoang Van E,Đà Nẵng,25.0,2023.0,100.0,Tài chính - Ngân hàng,24.5,Điểm thi,98.0,2024-1,1.8,20.0,45.0
+SV1009,Nguyen Van A,Đà Nẵng,18.0,2023.0,72.0,Kế toán,22.0,Điểm thi,88.0,2024-1,3.5,20.0,87.5
+SV1009,Nguyen Van A,Đà Nẵng,18.0,2023.0,72.0,Kế toán,22.0,Điểm thi,88.0,2024-1,1.8,20.0,45.0
+SV1010,Le Van C,TP HCM,1.0,2023.0,4.0,Khoa học dữ liệu,19.5,Học bạ,78.0,,,,
+SV1011,Pham Thi D,TP HCM,23.75,2023.0,95.0,Công nghệ thông tin,18.0,Xét tuyển thẳng,72.0,2024-1,4.0,20.0,100.0
+SV1012,Hoang Van E,Đà Nẵng,23.75,2023.0,95.0,Tài chính - Ngân hàng,23.0,Học bạ,92.0,,,,
+SV1013,Le Van C,Nam Định,18.0,,72.0,Khoa học dữ liệu,24.5,Điểm thi,98.0,,,,
+SV1014,Pham Thi D,Nam Định,18.0,2022.0,72.0,Tài chính - Ngân hàng,19.5,Điểm thi,78.0,2024-1,3.5,,87.5
+SV1015,Pham Thi D,Hà Nội,24.5,2022.0,98.0,Kế toán,23.0,Điểm thi,92.0,2024-1,3.2,,80.0
+SV1016,Nguyen Van A,TP HCM,18.0,,72.0,Công nghệ thông tin,24.5,Điểm thi,98.0,2024-1,4.0,18.0,100.0
+SV1017,Pham Thi D,Hà Nội,1.0,2022.0,4.0,Kế toán,19.5,Học bạ,78.0,2024-1,4.0,20.0,100.0
+SV1018,Hoang Van E,Hà Nội,23.75,,95.0,Kế toán,23.0,Xét tuyển thẳng,92.0,,,,
+SV1019,Tran Thi B,Đà Nẵng,24.5,2023.0,98.0,Khoa học dữ liệu,26.0,Điểm thi,104.0,,,,
+SV1020,Nguyen Van A,TP HCM,24.5,2023.0,98.0,Công nghệ thông tin,18.0,Học bạ,72.0,2024-1,4.0,18.0,100.0
+SV1021,Pham Thi D,Nam Định,24.5,2023.0,98.0,Tài chính - Ngân hàng,24.5,Xét tuyển thẳng,98.0,,,,
+SV1022,Pham Thi D,Nam Định,20.5,2022.0,82.0,Kế toán,22.0,Xét tuyển thẳng,88.0,,,,
+SV1023,Hoang Van E,Hà Nội,18.0,2023.0,72.0,Khoa học dữ liệu,24.5,Học bạ,98.0,,,,
+SV1024,Hoang Van E,Nam Định,23.75,2022.0,95.0,Kế toán,20.0,Xét tuyển thẳng,80.0,2024-1,3.2,20.0,80.0
+SV1025,Nguyen Van A,Nam Định,1.0,,4.0,Công nghệ thông tin,26.0,Xét tuyển thẳng,104.0,2024-1,4.0,,100.0
+SV1025,Nguyen Van A,Nam Định,1.0,,4.0,Công nghệ thông tin,26.0,Xét tuyển thẳng,104.0,2024-1,3.0,20.0,75.0
+SV1026,Le Van C,Nam Định,27.5,,110.0,Công nghệ thông tin,19.5,Xét tuyển thẳng,78.0,2024-1,3.2,14.0,80.0
+SV1027,Pham Thi D,Nam Định,18.0,2023.0,72.0,Công nghệ thông tin,19.5,Học bạ,78.0,2024-1,3.5,14.0,87.5
+SV1027,Pham Thi D,Nam Định,18.0,2023.0,72.0,Công nghệ thông tin,19.5,Học bạ,78.0,2024-1,3.0,20.0,75.0
+SV1028,Hoang Van E,Nam Định,18.0,2022.0,72.0,Khoa học dữ liệu,21.0,Học bạ,84.0,2024-1,3.2,,80.0
+SV1029,Le Van C,Đà Nẵng,23.75,2023.0,95.0,Kế toán,20.0,Học bạ,80.0,2024-1,3.0,20.0,75.0
+SV1030,Le Van C,Nam Định,20.5,2023.0,82.0,Tài chính - Ngân hàng,26.0,Xét tuyển thẳng,104.0,2024-1,3.0,20.0,75.0
+SV1031,Le Van C,TP HCM,23.75,2023.0,95.0,Công nghệ thông tin,24.5,Học bạ,98.0,2024-1,3.2,20.0,80.0
+SV1032,Pham Thi D,Nam Định,23.0,2022.0,92.0,Khoa học dữ liệu,19.5,Điểm thi,78.0,2024-1,3.0,14.0,75.0
+SV1033,Pham Thi D,Hà Nội,23.75,2022.0,95.0,Công nghệ thông tin,19.5,Học bạ,78.0,2024-1,2.5,,62.5
+SV1034,Tran Thi B,Nam Định,18.0,,72.0,Khoa học dữ liệu,21.0,Học bạ,84.0,2024-1,4.0,14.0,100.0
+SV1035,Pham Thi D,TP HCM,23.75,2022.0,95.0,Kế toán,18.0,Xét tuyển thẳng,72.0,2024-1,4.0,20.0,100.0
+SV1035,Pham Thi D,TP HCM,23.75,2022.0,95.0,Kế toán,18.0,Xét tuyển thẳng,72.0,2024-1,3.0,,75.0
+SV1036,Pham Thi D,Nam Định,18.0,2023.0,72.0,Khoa học dữ liệu,23.0,Học bạ,92.0,2024-1,2.5,18.0,62.5
+SV1037,Le Van C,Nam Định,1.0,2023.0,4.0,Kế toán,20.0,Điểm thi,80.0,2024-1,2.5,18.0,62.5
+SV1038,Pham Thi D,Đà Nẵng,25.0,,100.0,Công nghệ thông tin,20.0,Điểm thi,80.0,2024-1,4.0,18.0,100.0
+SV1039,Hoang Van E,TP HCM,18.0,2023.0,72.0,Kế toán,24.5,Học bạ,98.0,,,,
+SV1040,Nguyen Van A,Đà Nẵng,23.0,2023.0,92.0,Tài chính - Ngân hàng,20.0,Học bạ,80.0,,,,
+SV1041,Le Van C,Đà Nẵng,23.75,2023.0,95.0,Tài chính - Ngân hàng,26.0,Điểm thi,104.0,,,,
+SV1042,Le Van C,TP HCM,27.5,2023.0,110.0,Kế toán,18.0,Xét tuyển thẳng,72.0,2024-1,2.5,20.0,62.5
+SV1043,Hoang Van E,Đà Nẵng,18.0,2023.0,72.0,Tài chính - Ngân hàng,24.5,Điểm thi,98.0,,,,
+SV1044,Tran Thi B,Hà Nội,24.5,2023.0,98.0,Công nghệ thông tin,24.5,Học bạ,98.0,2024-1,3.5,20.0,87.5
+SV1045,Hoang Van E,Đà Nẵng,23.0,2023.0,92.0,Tài chính - Ngân hàng,20.0,Học bạ,80.0,2024-1,3.0,,75.0
+SV1045,Hoang Van E,Đà Nẵng,23.0,2023.0,92.0,Tài chính - Ngân hàng,20.0,Học bạ,80.0,2024-1,2.5,18.0,62.5
+SV1046,Tran Thi B,Nam Định,23.75,2022.0,95.0,Kế toán,22.0,Xét tuyển thẳng,88.0,2024-1,2.5,18.0,62.5
+SV1047,Pham Thi D,TP HCM,23.75,2023.0,95.0,Khoa học dữ liệu,20.0,Điểm thi,80.0,2024-1,4.0,20.0,100.0
+SV1047,Pham Thi D,TP HCM,23.75,2023.0,95.0,Khoa học dữ liệu,20.0,Điểm thi,80.0,2024-1,3.2,18.0,80.0
+SV1047,Pham Thi D,TP HCM,23.75,2023.0,95.0,Khoa học dữ liệu,20.0,Điểm thi,80.0,2024-1,3.2,20.0,80.0
+SV1047,Pham Thi D,TP HCM,23.75,2023.0,95.0,Khoa học dữ liệu,20.0,Điểm thi,80.0,2024-1,3.2,18.0,80.0
+SV1048,Pham Thi D,Đà Nẵng,18.0,2022.0,72.0,Tài chính - Ngân hàng,24.5,Xét tuyển thẳng,98.0,2024-1,2.5,,62.5
+SV1049,Hoang Van E,Hà Nội,18.0,2023.0,72.0,Công nghệ thông tin,20.0,Học bạ,80.0,,,,
+SV1050,Pham Thi D,TP HCM,23.75,,95.0,Tài chính - Ngân hàng,18.0,Xét tuyển thẳng,72.0,2024-1,4.0,20.0,100.0
+SV1050,Pham Thi D,TP HCM,23.75,,95.0,Tài chính - Ngân hàng,18.0,Xét tuyển thẳng,72.0,2024-1,3.5,18.0,87.5
+SV1051,Le Van C,Đà Nẵng,18.0,2023.0,72.0,Công nghệ thông tin,26.0,Xét tuyển thẳng,104.0,2024-1,3.5,14.0,87.5
+SV1051,Le Van C,Đà Nẵng,18.0,2023.0,72.0,Công nghệ thông tin,26.0,Xét tuyển thẳng,104.0,2024-1,3.2,18.0,80.0
+SV1052,Tran Thi B,Nam Định,1.0,2022.0,4.0,Công nghệ thông tin,19.5,Điểm thi,78.0,,,,
+SV1053,Le Van C,TP HCM,20.5,,82.0,Công nghệ thông tin,20.0,Học bạ,80.0,,,,
+SV1054,Nguyen Van A,Nam Định,1.0,2022.0,4.0,Kế toán,26.0,Học bạ,104.0,2024-1,1.8,14.0,45.0
+SV1055,Nguyen Van A,Đà Nẵng,25.0,,100.0,,,,,,,,
+SV1056,Tran Thi B,Hà Nội,27.5,2022.0,110.0,,,,,,,,
+SV1057,Nguyen Van A,Hà Nội,1.0,2022.0,4.0,,,,,2024-1,1.8,,45.0
+SV1057,Nguyen Van A,Hà Nội,1.0,2022.0,4.0,,,,,2024-1,3.0,18.0,75.0
+SV1058,Hoang Van E,Hà Nội,23.0,,92.0,,,,,,,,
+SV1059,Le Van C,TP HCM,25.0,2023.0,100.0,,,,,2024-1,4.0,20.0,100.0
